@@ -25,7 +25,7 @@ selected_item = st.radio(
 
 st.divider()
 
-input_message = st.text_input(label="文字数のカウント対象となるテキストを入力してください。")
+input_message = st.text_input(label="質問となるテキストを入力してください。")
 text_count = len(input_message)
 
 if selected_item == "物理学の専門家":
@@ -44,5 +44,5 @@ if st.button("実行"):
 
     result = llm(messages)
 
-    print(result.content)
+    st.write(result.content)
 
