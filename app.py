@@ -1,10 +1,10 @@
 from dotenv import load_dotenv
 load_dotenv()
 
+import os
 from openai import OpenAI
 client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
 
-import os
 from langchain_openai import ChatOpenAI
 from langchain.schema import SystemMessage, HumanMessage
 
